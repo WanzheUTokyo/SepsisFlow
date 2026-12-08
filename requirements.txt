@@ -1,0 +1,19 @@
+# Core (models and inference)
+numpy>=2.0
+pandas>=2.2
+pyarrow>=16
+scipy>=1.13
+scikit-learn>=1.7
+lightgbm==4.6.0
+torch>=2.5
+transformers>=4.44
+safetensors>=0.4
+hf-ehr>=0.1.4
+
+# Recurrent encoder path and the patient-state network on GPU
+mamba-ssm>=2.2
+causal-conv1d>=1.4
+
+# Downstream analyses
+shap==0.48.0
+joblib>=1.4
